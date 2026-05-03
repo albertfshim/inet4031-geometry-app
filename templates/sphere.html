@@ -1,6 +1,23 @@
+<!DOCTYPE html>
 <html>
-<head></head>
+<head><title>Sphere Calculator</title></head>
 <body>
-<!-- Need a Form Here -->
+    <h3>Sphere Volume Calculator</h3>
+    
+    <form action="/sphere" method="POST">
+        <input type="text" name="rad" placeholder="Enter Radius" value="{{ radius }}">
+        <input type="submit" value="Calculate">
+    </form>
+
+    <!-- This section only shows up if there is a result to show -->
+    {% if volume %}
+        <hr>
+        <h4>Results:</h4>
+        <p>For a radius of <strong>{{ radius }}</strong>:</p>
+        <p>The Volume is: <strong>{{ volume }}</strong></p>
+    {% endif %}
+
+    <br>
+    <a href="/">Back to Home</a>
 </body>
 </html>
